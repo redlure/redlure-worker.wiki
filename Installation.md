@@ -4,7 +4,7 @@ Redlure workers require Python3.7 and pipenv is used to manage dependencies. Wor
 pip3 install pipenv
 git clone https://github.com/redlure/redlure-worker.git
 cd redlure-worker
-pipenv install
+sudo ./install.sh
 sudo pipenv run ./redlure-worker.py
 ```
 
