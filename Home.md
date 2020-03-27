@@ -1,1 +1,2 @@
-Welcome to the redlure-worker wiki!
+[Installation](Installation)
+[Process Flow](Process-Flow)
