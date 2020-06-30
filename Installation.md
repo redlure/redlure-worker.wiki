@@ -1,14 +1,13 @@
 # Installing Redlure Worker
 Redlure workers require Python3.7 and pipenv is used to manage dependencies. Workers require root privileges to run. To install a worker on your system run the following commands:
 ```
-pip3 install pipenv
 git clone https://github.com/redlure/redlure-worker.git
 cd redlure-worker
 sudo ./install.sh
 sudo pipenv run ./redlure-worker.py
 ```
 
-Note: The worker API runs within the virtual environment, but the Flask apps used to host phishing sites are not. Several Python dependencies utilized by the phishing sites will be installed outside of the virtual environment.
+Note: The worker API runs within the virtual environment, but the Flask apps used to host phishing sites do not. Several Python dependencies utilized by the phishing sites will be installed outside of the virtual environment.
 
 ## Configuration
 Make changes to `config.py`:
