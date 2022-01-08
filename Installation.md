@@ -1,5 +1,5 @@
 # Installing Redlure Worker
-Redlure workers require Python3.7 and pipenv is used to manage dependencies. Workers require root privileges to run. To install a worker on your system run the following commands:
+Redlure workers require Python3.8 and pipenv is used to manage dependencies. Workers require root privileges to run. To install a worker on your system run the following commands:
 ```
 git clone https://github.com/redlure/redlure-worker.git
 cd redlure-worker
